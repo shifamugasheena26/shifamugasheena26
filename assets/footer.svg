@@ -1,23 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="120" viewBox="0 0 1000 120" role="img" aria-labelledby="footer-title">
-  <title id="footer-title">Shifa Mugasheena footer</title>
-  <defs>
-    <linearGradient id="fline" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#701A3D" stop-opacity="0"/>
-      <stop offset="0.5" stop-color="#C77B9B"/>
-      <stop offset="1" stop-color="#701A3D" stop-opacity="0"/>
-    </linearGradient>
-    <linearGradient id="fbg" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#10070C"/>
-      <stop offset="1" stop-color="#190B12"/>
-    </linearGradient>
-  </defs>
-  <rect width="1000" height="120" fill="url(#fbg)"/>
-  <path d="M0 30 H1000" stroke="url(#fline)" stroke-width="1.5">
-    <animate attributeName="opacity" values="0.4;1;0.4" dur="4s" repeatCount="indefinite"/>
-  </path>
-  <circle r="3" fill="#E5B5C7">
-    <animateMotion dur="7s" repeatCount="indefinite" path="M0 30 H1000"/>
-  </circle>
-  <text x="500" y="72" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" letter-spacing="5" fill="#F8F0F3">SHIFA MUGASHEENA</text>
-  <text x="500" y="98" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="2" fill="#C77B9B">Thanks for visiting · Keep learning</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="170" viewBox="0 0 1000 170"><defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1D0A14"/><stop offset="55%" stop-color="#120710"/><stop offset="100%" stop-color="#4A1229"/></linearGradient>
+<linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#701A3D"/><stop offset="50%" stop-color="#DB6B9A"/><stop offset="100%" stop-color="#F3A5C7"/></linearGradient>
+<radialGradient id="glow"><stop offset="0%" stop-color="#DB6B9A" stop-opacity=".32"/><stop offset="100%" stop-color="#DB6B9A" stop-opacity="0"/></radialGradient>
+<linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#451126" stop-opacity=".92"/><stop offset="100%" stop-color="#1D0A14" stop-opacity=".96"/></linearGradient>
+<pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#DB6B9A" stroke-opacity=".06"/></pattern>
+<style>
+.heading{font-family:Arial,Helvetica,sans-serif;font-size:32px;font-weight:800;letter-spacing:7px;fill:#FFF3F8}
+.sub{font-family:Arial,Helvetica,sans-serif;font-size:11px;font-weight:700;letter-spacing:4px;fill:#E5A8C0}
+.label{font-family:Arial,Helvetica,sans-serif;font-size:11px;font-weight:800;letter-spacing:2px;fill:#F3A5C7}
+.title{font-family:Arial,Helvetica,sans-serif;font-size:19px;font-weight:800;fill:#FFF3F8}
+.desc{font-family:Arial,Helvetica,sans-serif;font-size:12.5px;fill:#EAD3DE}
+.pill{font-family:Arial,Helvetica,sans-serif;font-size:10.5px;font-weight:800;letter-spacing:1px;fill:#FFE8F1}
+.card{fill:url(#card);stroke:#8A2A52;stroke-width:1.2}
+@keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
+.pulse{animation:pulse 3s ease-in-out infinite}
+</style></defs>
+<rect width="1000" height="170" rx="22" fill="url(#bg)"/><rect width="1000" height="170" rx="22" fill="url(#grid)"/>
+<rect x="1" y="1" width="998" height="168" rx="22" fill="none" stroke="#701A3D" stroke-width="2"/>
+<circle cx="500" cy="85" r="210" fill="url(#glow)"/>
+<text x="500" y="72" text-anchor="middle" class="heading" font-size="26">SHIFA MUGASHEENA A</text>
+<rect x="440" y="86" width="120" height="4" rx="2" fill="url(#accent)"/>
+<text x="500" y="120" text-anchor="middle" class="sub">LEARN  •  BUILD  •  GROW</text>
+<text x="500" y="146" text-anchor="middle" class="desc">Thanks for visiting my profile</text></svg>
