@@ -4,9 +4,6 @@
 
 <br/>
 
-<img src="https://avatars.githubusercontent.com/u/257265778?v=4" alt="Shifa Mugasheena A" width="180" />
-
-<br/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-shifamugasheena26-701A3D?style=for-the-badge&logo=github&logoColor=F8F0F3)](https://github.com/shifamugasheena26)
 [![Java](https://img.shields.io/badge/Java-451126?style=for-the-badge&logo=openjdk&logoColor=F8F0F3)](https://github.com/shifamugasheena26/DSA-Java)
